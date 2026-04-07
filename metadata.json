@@ -1,0 +1,5 @@
+{
+  "name": "CyberDeck SRS",
+  "description": "A mobile-first, spaced-repetition flashcard app designed for cybersecurity students. Features AI-powered card generation and an intelligent scheduling algorithm to maximize retention.",
+  "requestFramePermissions": []
+}
